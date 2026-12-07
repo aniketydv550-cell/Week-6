@@ -53,22 +53,3 @@ src/
   main.jsx
 ```
 
-## Public GitHub submission
-1. Create a new repository on your GitHub account and set visibility to **Public**.
-2. In this project folder, run:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Build SkyCast multi-page weather app"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   git push -u origin main
-   ```
-
-3. Replace the placeholder remote with your actual repository URL.
-4. Open the repository in a private/incognito browser window to verify that it is publicly accessible.
-5. Copy the repository URL into the project report before submission.
-
-## Notes
-Weather data requires an internet connection. API availability and returned observations depend on Open-Meteo and the selected location. The API's current-weather values are model-based current conditions, not a physical weather-station guarantee.
